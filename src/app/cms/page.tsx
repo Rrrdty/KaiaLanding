@@ -1,0 +1,1 @@
+import type { Metadata } from "next";import CmsEditor from "@/components/cms/CmsEditor";export const metadata:Metadata={title:"CMS KAIA B2B",robots:{index:false,follow:false}};export default function CmsPage(){return <CmsEditor/>}

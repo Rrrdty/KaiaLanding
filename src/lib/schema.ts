@@ -1,0 +1,3 @@
+import type { KaiaContent } from "@/types/content";
+export const organizationSchema=(c:KaiaContent)=>({"@context":"https://schema.org","@type":"Organization",name:c.company.name,alternateName:c.company.brand,url:c.company.website,slogan:c.company.tagline,address:{"@type":"PostalAddress",streetAddress:"Taman Yasmin, Jl. Bambu Raya No. 3",addressLocality:"Kota Bogor",addressRegion:"Jawa Barat",postalCode:"16112",addressCountry:"ID"},areaServed:"Indonesia"});
+export const productSchema=(c:KaiaContent)=>({"@context":"https://schema.org","@type":"ItemList",itemListElement:c.products.map((p,i)=>({"@type":"ListItem",position:i+1,item:{"@type":"Product",name:p.name,category:p.category,description:p.desc,brand:{"@type":"Brand",name:c.company.brand}}}))});
